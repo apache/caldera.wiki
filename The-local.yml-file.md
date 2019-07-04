@@ -1,0 +1,26 @@
+CALDERA's configuration file - located at conf/local.yml - contains all the configuration CALDERA requires to boot up. An example local.yml file is below:
+```
+host: 127.0.0.1
+port: 8888
+planner: plugins.stockpile.app.sequential
+payloads:
+  - plugins/stockpile/payloads
+exfil_dir: /tmp
+plugins:
+  - stockpile
+  - sandcat
+  - gui
+  - chain
+users:
+  admin: admin
+```
+
+A few key things to note:
+
+* Host: the IP address CALDERA is available at
+* Port: the port you serve CALDERA on
+* Planner: the module used to make decisions during a running operation. If you write your own planner, you should update the planner to point to it, instead of our default planner.
+* Payloads: a list of directories on the computer running CALDERA where the payload block of an ability will look to download the payload from. 
+* Exfil_dir: the directory to use when an ability exfiltrates files from the agent, sending them back to CALDERA. This feature is currently not in use. 
+* Plugins: the list of all loaded plugins. A plugin must be in this list to be available when CALDERA is running. Adding a plugin to this list will result in that plugin's hook.py file getting called when CALDERA boots up.
+* Users: the username/password credentials of all accounts you want to access the CALDERA login page
