@@ -3,6 +3,6 @@ An operation is started when you point an adversary at a group and have it run a
 An operation can be started with a number of optional configurations:
 
 * Cleanup: After the operation completes, it can execute all cleanup instructions for each ran ability. 
-* Fact source: You can attach a source of facts to an operation. This means the operation will start with "pre-knowledge" of the facts, which it can use to fill in variables inside the abilities. 
+* Fact source: You can attach a [source of facts](https://github.com/mitre/caldera/wiki/What-is-a-fact%3F) to an operation. This means the operation will start with "pre-knowledge" of the facts, which it can use to fill in variables inside the abilities. 
 * Stealth: An operation can either run normally or it can run in stealth. Running an operation in stealth means the operation will obfuscate each ability command so defensive measures are less likely to notice them. 
 * Jitter: Agents normally check in with CALDERA every 60 seconds. Once they realize they are part of an active operation, agents will start checking in according to the jitter time, which is by default 2/8. This fraction tells the agents that they should pause between 2 and 8 seconds (picked at random each time an agent checks in) before using the next ability. 
