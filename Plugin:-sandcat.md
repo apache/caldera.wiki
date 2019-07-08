@@ -31,3 +31,12 @@ When deploying a 54ndc47 agent, note that there are two parameters used when you
 
 * **Server**: This is the location of CALDERA. The agent must have connectivity to this host/port. 
 * **Group**: This is the group name that you would like the agent to join when it starts. The group does not have to exist.
+
+## Updating the agent
+
+If you would like to alter the GoLang code to modify the agent, you can find it in the sandcat plugin's gocat directory. After updating any of the code, you need to recompile the executable(s), using one of the below commands:
+```
+GOOS=windows go build -ldflags="-s -w" sandcat.go
+GOOS=linux go build -ldflags="-s -w" sandcat.go
+GOOS=darwin go build -ldflags="-s -w" sandcat.go
+```
