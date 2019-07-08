@@ -1,5 +1,7 @@
 The Sandcat plugin, otherwise known as 54ndc47, is the default agent that CALDERA ships with. 54ndc47 is currently written in GoLang for cross-platform compatibility. 
 
+54ndc47 agents require network connectivity to CALDERA at port 8888.
+
 ## Deploy 
 
 To deploy 54ndc47, use one of the built-in delivery commands which allows you to run the agent on any operating system. Each of these commands downloads the compiled 54ndc47 executable from CALDERA and runs it immediately:
