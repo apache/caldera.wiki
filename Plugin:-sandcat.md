@@ -24,3 +24,10 @@ while($true) {$url="http://localhost:8888/file/download";$wc=New-Object System.N
 ```
 
 Once the agent is running, it should show log messages when it beacons into CALDERA.
+
+## Options
+
+When deploying a 54ndc47 agent, note that there are two parameters used when you start the executable:
+
+* **Server**: This is the location of CALDERA. The agent must have connectivity to this host/port. 
+* **Group**: This is the group name that you would like the agent to join when it starts. The group does not have to exist.
