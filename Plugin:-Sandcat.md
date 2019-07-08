@@ -21,7 +21,6 @@ while true; do curl -sk -X POST -H 'file:sandcat-linux' http://localhost:8888/fi
 while($true) {$url="http://localhost:8888/file/download";$wc=New-Object System.Net.WebClient;$wc.Headers.add("file","sandcat.exe");$output="C:\Users\Public\sandcat.exe";$wc.DownloadFile($url,$output);C:\Users\Public\sandcat.exe http://localhost:8888 my_group; sleep 60}
 ```
 
-
-_Note: the IP address will need to be updated from localhost to the IP/FQDN where CALDERA is hosted._
+_Note_: the IP address will need to be updated from localhost to the IP/FQDN where CALDERA is hosted.
 
 Once the agent is running, it should show log messages when it beacons into CALDERA.
