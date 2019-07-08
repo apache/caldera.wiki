@@ -40,3 +40,5 @@ GOOS=windows go build -ldflags="-s -w" sandcat.go
 GOOS=linux go build -ldflags="-s -w" sandcat.go
 GOOS=darwin go build -ldflags="-s -w" sandcat.go
 ```
+
+Then, move the exeuctable(s) to the stockpile plugin's payload directory, so it can be downloaded.
