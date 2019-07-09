@@ -38,7 +38,7 @@ Each executor block consists of a:
 
 **Command**: A command can be 1-line or many and should contain the code you would like the ability to execute. The command can (optionally) contain variables, which are identified as #{variable}. In the example above, there is one variable used, #{files}. A variable means that you are letting CALDERA fill in the actual contents. CALDERA has 3 global variables: 
 
-* #{server} references the location of the CALDERA server itself, such as "http://localhost:8888". Because every agent may know the location of CALDERA differently, using the #{server} variable allows you to let the system determine the correct location of the server.
+* #{server} references the FQDN of the CALDERA server itself. Because every agent may know the location of CALDERA differently, using the #{server} variable allows you to let the system determine the correct location of the server.
 * #{group} is the group a particular agent is a part of. This variable is mainly useful for lateral movement, where your command can start an agent within the context of the agent starting it. 
 * #{files} is the location where CALDERA should download files, when requested. When an agent is started on a computer, it records the #{files} variable for itself, which is typically a writable temporary directory. Then, anytime you reference #{files}, the agent knows to reference that directory. All files downloaded from CALDERA during an operation are stored, by default, in that location.
 
