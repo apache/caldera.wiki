@@ -5,3 +5,7 @@ The abilities inside an adversary can optionally be grouped into phases, which a
 An adversary can contain abilities which can be used on any platform (operating system). As an operation runs an adversary, CALDERA will match each ability to each agent and only send the matching ones to the agent.
 
 Adversaries can be built either through the GUI or by updating the adversaries.yml which is in the Stockpile plugin.
+
+***
+
+[What is a planner?](https://github.com/mitre/caldera/wiki/What-is-a-planner%3F)
