@@ -8,3 +8,7 @@ An operation can be started with a number of optional configurations:
 * Jitter: Agents normally check in with CALDERA every 60 seconds. Once they realize they are part of an active operation, agents will start checking in according to the jitter time, which is by default 2/8. This fraction tells the agents that they should pause between 2 and 8 seconds (picked at random each time an agent checks in) before using the next ability. 
 
 When an operation runs, if it collects any new facts, a new fact source will be created automatically. This means that you can attach the [facts](https://github.com/mitre/caldera/wiki/What-is-a-fact%3F) found in one operation to bootstrap another one.
+
+***
+
+[The local.yml file](https://github.com/mitre/caldera/wiki/The-local.yml-file)
