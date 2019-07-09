@@ -24,3 +24,7 @@ A few key things to note:
 * Exfil_dir: the directory to use when an ability exfiltrates files from the agent, sending them back to CALDERA. This feature is currently not in use. 
 * [Plugins](https://github.com/mitre/caldera/wiki/What-is-a-plugin%3F): the list of all loaded plugins. A plugin must be in this list to be available when CALDERA is running. Adding a plugin to this list will result in that plugin's hook.py file getting called when CALDERA boots up.
 * Users: the username/password credentials of all accounts you want to access the CALDERA login page
+
+***
+
+[File upload & download](https://github.com/mitre/caldera/wiki/File-upload-&-download)
