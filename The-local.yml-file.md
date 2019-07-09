@@ -17,7 +17,7 @@ users:
 
 A few key things to note:
 
-* **Host**: the IP address CALDERA is available at
+* **Host**: the IP address CALDERA is available at. You may need to change this to 0.0.0.0 to serve CALDERA on all interfaces, if you anticipate remote machines directly connecting to it.
 * **Port**: the port you serve CALDERA on
 * **Planner**: the module used to make decisions during a running operation. If you write your own [planner](https://github.com/mitre/caldera/wiki/What-is-a-planner%3F), you should update this field to point to it, instead of our default planner.
 * **Payloads**: a list of directories on the computer running CALDERA where calls to the [/file/download endpoint](https://github.com/mitre/caldera/wiki/File-upload-&-download) will look for files
