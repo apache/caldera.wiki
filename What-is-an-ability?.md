@@ -51,3 +51,7 @@ You can use these global variables freely and they will be filled in before the 
 Cleanup is not needed for abilities, like above, which download files through the payload block. Upon an operation completing, all payload files will be removed from the client (agent) computers.
 
 Abilities can be added or updated in the Stockpile plugin's abilities directory.
+
+***
+
+[What is a fact?](https://github.com/mitre/caldera/wiki/What-is-a-fact%3F)
