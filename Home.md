@@ -1,6 +1,9 @@
-Welcome to the CALDERA wiki! 
+CALDERA documentation can be used one of two ways:
 
-Navigate through the topics on the right. If there is an unclear topic, please open a GitHub issue for the development team to address. Alternatively, feel free to contribute wiki pages back to us if we're missing something useful.
+1. Pick specific topics from the sidebar to learn about.
+2. Follow the links via our "tour",  which can be identified by the link under a given wiki page. 
+
+Feel free to contribute wiki pages back to us if we're missing something useful.
 
 ***
 
