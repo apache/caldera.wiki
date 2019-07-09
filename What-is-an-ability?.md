@@ -43,6 +43,8 @@ Each executor block consists of a:
 * #{group} is the group a particular agent is a part of. This variable is mainly useful for lateral movement, where your command can start an agent within the context of the agent starting it. 
 * #{files} is the location where CALDERA should download files, when requested. When an agent is started on a computer, it records the #{files} variable for itself, which is typically a writable temporary directory. Then, anytime you reference #{files}, the agent knows to reference that directory. All files downloaded from CALDERA during an operation are stored, by default, in that location.
 
+Global variables can be identified quickly because they will be single words.
+
 You can use these global variables freely and they will be filled in before the ability is used. Alternatively, you can write in your own variables and supply CALDERA with facts to fill them in. 
 
 **Payload**: A file which the ability requires in order to run. In the windows executor above, the payload is wifi.ps1. This means, before the ability is used, the agent will download wifi.ps1 from CALDERA (storing it in the location #{files}). If the file already exists in #{files}, it will not re-download it. You can store any type of file in the payload directories specified in CALDERA's conf/local.yml file.
