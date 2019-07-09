@@ -7,4 +7,7 @@ Files can be uploaded to CALDERA by POST'ing a file to the /file/upload endpoint
 Files can be dowloaded from CALDERA through the /file/download endpoint. This endpoint requires an HTTP header called "file" with the file name as the value. When a file is requested, CALDERA will look inside each of the payload directories listed in the local.yml file until it finds a file matching the name.
 
 Files can also be downloaded indirectly through the [payload block of an ability](https://github.com/mitre/caldera/wiki/What-is-an-ability%3F).
- 
+
+***
+
+[What is a plugin?](https://github.com/mitre/caldera/wiki/What-is-a-plugin%3F)
