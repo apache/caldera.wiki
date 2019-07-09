@@ -50,7 +50,7 @@ You can use these global variables freely and they will be filled in before the 
 
 Cleanup is not needed for abilities, like above, which download files through the payload block. Upon an operation completing, all payload files will be removed from the client (agent) computers.
 
-Abilities can be added or updated in the Stockpile plugin's abilities directory.
+Abilities can also make use of two CALDERA REST API endpoints, [file upload and file download](https://github.com/mitre/caldera/wiki/File-upload-&-download).
 
 ***
 
