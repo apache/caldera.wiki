@@ -7,4 +7,4 @@ The stockpile plugin adds a few components to CALDERA:
 
 ***
 
-[Plugin: gui](https://github.com/mitre/caldera/wiki/Plugin:-sandcat)
+[Plugin: sandcat](https://github.com/mitre/caldera/wiki/Plugin:-sandcat)
