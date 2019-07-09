@@ -17,13 +17,13 @@ users:
 
 A few key things to note:
 
-* Host: the IP address CALDERA is available at
-* Port: the port you serve CALDERA on
-* [Planner](https://github.com/mitre/caldera/wiki/What-is-a-planner%3F): the module used to make decisions during a running operation. If you write your own planner, you should update this field to point to it, instead of our default planner.
-* Payloads: a list of directories on the computer running CALDERA where calls to the [/file/download endpoint](https://github.com/mitre/caldera/wiki/File-upload-&-download) will look for files
-* Exfil_dir: the directory to use when an ability exfiltrates files from the agent, sending them back to CALDERA. This feature is currently not in use. 
-* [Plugins](https://github.com/mitre/caldera/wiki/What-is-a-plugin%3F): the list of all loaded plugins. A plugin must be in this list to be available when CALDERA is running. Adding a plugin to this list will result in that plugin's hook.py file getting called when CALDERA boots up.
-* Users: the username/password credentials of all accounts you want to access the CALDERA login page
+* **Host**: the IP address CALDERA is available at
+* **Port**: the port you serve CALDERA on
+* **Planner**: the module used to make decisions during a running operation. If you write your own [planner](https://github.com/mitre/caldera/wiki/What-is-a-planner%3F), you should update this field to point to it, instead of our default planner.
+* **Payloads**: a list of directories on the computer running CALDERA where calls to the [/file/download endpoint](https://github.com/mitre/caldera/wiki/File-upload-&-download) will look for files
+* **Exfil_dir**: the directory to use when an ability exfiltrates files from the agent, sending them back to CALDERA. This feature is currently not in use. 
+* **Plugins**: the list of all loaded [plugins]((https://github.com/mitre/caldera/wiki/What-is-a-plugin%3F)). A plugin must be in this list to be available when CALDERA is running. Adding a plugin to this list will result in that plugin's hook.py file getting called when CALDERA boots up.
+* **Users**: the username/password credentials of all accounts you want to access the CALDERA login page
 
 ***
 
