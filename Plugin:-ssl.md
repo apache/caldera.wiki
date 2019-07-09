@@ -4,3 +4,7 @@ The SSL plugin adds HTTPS to CALDERA.
 When this plugin has been loaded, CALDERA will start the HAProxy service on the machine and then serve CALDERA at https://127.0.0.1:443, instead of the normal http://127.0.0.1:8888.
 
 Keep in mind, that if using this plugin, all deployed agents should use the correct address to connect to CALDERA.
+
+***
+
+[Plugin: stockpile](https://github.com/mitre/caldera/wiki/Plugin:-stockpile)
