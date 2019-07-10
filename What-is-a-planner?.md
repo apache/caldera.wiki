@@ -6,7 +6,11 @@ A planner must have a class named "LogicalPlanner" with a function "execute", wh
 
 ## The _Sequential_ planner
 
-CALDERA ships with a default planner, sequential.
+CALDERA ships with a default planner, sequential. During each phase of the operation, the sequential planner loops through all agents (which are part of the operation's group) and sends each of them a list of all ability commands the planner thinks it can complete. It then waits for each agent to complete their list of commands before moving on to the next phase.
+
+The sequential planner has no "smart" logic to prioritize the ability commands or apply evasion techniques or other advanced A.I. capabilities. 
+
+ 
 
 ***
 
