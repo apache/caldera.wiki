@@ -17,6 +17,7 @@ Files can also be downloaded indirectly through the [payload block of an ability
 ```
 curl -X POST -H "file:wifi.sh" http://localhost:8888/file/download > wifi.sh
 ```
+> The [54ndc47 plugin](https://github.com/mitre/caldera/wiki/Plugin:-sandcat) delivery commands utilize the file download endpoint to drop the agent on a host
 
 ***
 
