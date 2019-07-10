@@ -90,7 +90,7 @@ class AbilityFetcher:
 
 Now that our initialize function is filled in, let's add the plugin to the local.yml file and restart CALDERA. Once running, in a browser or via cURL, navigate to 127.0.0.1:8888/get/abilities. If all worked, you should get a JSON response back, with all the abilities within CALDERA. 
 
-Next, let's make it visual.
+## Making it visual
 
 Start by creating a "templates" directory inside your plugin directory (abilities). Inside the templates directory, create a new file called abilities.html. Ensure the content looks like:
 ```
