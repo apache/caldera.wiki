@@ -13,6 +13,11 @@ Files can be dowloaded from CALDERA through the /file/download endpoint. This en
 
 Files can also be downloaded indirectly through the [payload block of an ability](https://github.com/mitre/caldera/wiki/What-is-an-ability%3F).
 
+### Example
+```
+curl -X POST -H "file:wifi.sh" http://localhost:8888/file/download > wifi.sh
+```
+
 ***
 
 [What is a plugin?](https://github.com/mitre/caldera/wiki/What-is-a-plugin%3F)
