@@ -6,9 +6,9 @@ Plugins are stored in the plugins directory. If a plugin is also listed in the l
 
 ## Creating the structure
 
-Start by creating a new directory called "plugmein" in CALDERA's plugins directory. In this directory, create a hook.py file and ensure it looks like this:
+Start by creating a new directory called "abilities" in CALDERA's plugins directory. In this directory, create a hook.py file and ensure it looks like this:
 ```
-name = 'plugmein'
+name = 'Abilities'
 description = 'A sample plugin for demonstration purposes'
 address = None
 
@@ -17,7 +17,7 @@ async def initialize(app, services):
     pass
 ```
 
-The name should always be a single word, the description a phrase, and the address should be None, unless your plugin exposes new GUI pages. Our example plugin will be called "plugmein".
+The name should always be a single word, the description a phrase, and the address should be None, unless your plugin exposes new GUI pages. Our example plugin will be called "abilities".
 
 ## The _initialize_ function
 
@@ -69,14 +69,14 @@ Now it's time to fill in your own initialize function. Let's start by appending 
 ```
 from aiohttp import web
 
-name = 'plugmein'
+name = 'Abilities'
 description = 'A sample plugin for demonstration purposes'
 address = None
 
 
 async def initialize(app, services):
     fetcher = AbilityFetcher(services)
-    app.router.add_route('*', '/interesting/stuff', fetcher.get_abilities)
+    app.router.add_route('*', '/get/abilities', fetcher.get_abilities)
 
 
 class AbilityFetcher:
@@ -85,7 +85,65 @@ class AbilityFetcher:
         self.services = services
 
     async def get_abilities(self, request):
-        return web.json_response(await self.services.get('data_svc').explode_abilities())
+        return web.json_response(dict(abilities=await self.services.get('data_svc').explode_abilities()))
 ```
 
-Now that our initialize function is filled in, let's add the plugin to the local.yml file and restart CALDERA. Once running, in a browser or via cURL, navigate to 127.0.0.1:8888/interesting/stuff. You should get a JSON response back, with all the abilities within CALDERA. 
+Now that our initialize function is filled in, let's add the plugin to the local.yml file and restart CALDERA. Once running, in a browser or via cURL, navigate to 127.0.0.1:8888/get/abilities. If all worked, you should get a JSON response back, with all the abilities within CALDERA. 
+
+Next, let's make it visual.
+
+Start by creating a "templates" directory inside your plugin directory (abilities). Inside the templates directory, create a new file called abilities.html. Ensure the content looks like:
+```
+<html>
+<head>
+  <title>Abilities | Dashboard</title>
+  <link rel="shortcut icon" type="image/png" href="/gui/img/favicon.png"/>
+  <link rel="stylesheet" href="/gui/css/shared.css">
+  <link rel="stylesheet" href="/gui/css/navbar.css">
+</head>
+<body>
+    <div class="topnav">
+      <a href="/">Home</a>
+      <a class="active" href="/get/abilities">Abilities</a>
+      <div class="topnav-right">
+        <a href="/logout">Logout</a>
+      </div>
+    </div>
+    <div>
+        {% for a in abilities %}
+            <pre style="color:white">{{ a }}</pre>
+            <hr>
+        {% endfor %}
+    </div>
+</body>
+</html>
+```
+
+Note how the header includes the shared CSS files from the GUI plugin. 
+
+Then, back in your hook.py file, let's fill in the address variable and ensure we return the new abilities.html page when a user requests 127.0.0.1/get/abilities. Here is the full hook.py:
+```
+from aiohttp_jinja2 import template
+
+
+name = 'Abilities'
+description = 'A sample plugin for demonstration purposes'
+address = 'get/abilities'
+
+
+async def initialize(app, services):
+    fetcher = AbilityFetcher(services)
+    app.router.add_route('*', '/get/abilities', fetcher.get_abilities)
+
+
+class AbilityFetcher:
+
+    def __init__(self, services):
+        self.services = services
+
+    @template('abilities.html')
+    async def get_abilities(self, request):
+        return dict(abilities=await self.services.get('data_svc').explode_abilities())
+``` 
+
+Restart CALDERA and navigate to the home page. You should see a new "abilities" tab at the top, clicking on this should navigate you to the new abilities.html page you created. 
