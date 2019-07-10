@@ -13,11 +13,12 @@ Files can be dowloaded from CALDERA through the /file/download endpoint. This en
 
 Files can also be downloaded indirectly through the [payload block of an ability](https://github.com/mitre/caldera/wiki/What-is-an-ability%3F).
 
+> The [54ndc47 plugin](https://github.com/mitre/caldera/wiki/Plugin:-sandcat) delivery commands utilize the file download endpoint to drop the agent on a host
+
 ### Example
 ```
 curl -X POST -H "file:wifi.sh" http://localhost:8888/file/download > wifi.sh
 ```
-> The [54ndc47 plugin](https://github.com/mitre/caldera/wiki/Plugin:-sandcat) delivery commands utilize the file download endpoint to drop the agent on a host
 
 ***
 
