@@ -92,7 +92,7 @@ Now that our initialize function is filled in, let's add the plugin to the local
 
 ## Making it visual
 
-Now, right now we have a usable plugin, but we want to make it more visually appealing. 
+Now we have a usable plugin, but we want to make it more visually appealing. 
 
 Start by creating a "templates" directory inside your plugin directory (abilities). Inside the templates directory, create a new file called abilities.html. Ensure the content looks like:
 ```
