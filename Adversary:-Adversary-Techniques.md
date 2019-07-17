@@ -184,6 +184,6 @@ implementation of ATT&CK Technique `T1059`, which belongs to the `Execution` tac
  examine or modify them arise.
  
 With all of this in place, starting the server with Adversary mode enabled will load the new technique, allowing it 
-to show up and be used within Adversary mode. ![alt text](https://github.com/mitre/caldera_docs/blob/master/images/newtech.PNG "whoami Step integrated") Although this 
+to show up and be used within Adversary mode. ![alt text](https://github.com/mitre/caldera-docs/blob/master/images/newtech.PNG "whoami Step integrated") Although this 
 barely scratches the surface of what Adversary mode can do, it should serve as a brief introduction to the components
  involved in using and creating Adversary mode techniques. 
