@@ -1,5 +1,5 @@
 CALDERA's configuration file - located at conf/local.yml - contains all the configuration CALDERA requires to boot up. An example local.yml file is below:
-```
+```yaml
 host: 127.0.0.1
 port: 8888
 payloads:
