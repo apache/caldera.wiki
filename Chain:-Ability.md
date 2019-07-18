@@ -23,7 +23,7 @@ for, such as the Stockpile plugin's abilities directory.
 As a demonstration, this guide will walk through the breakdown of an existing ability, specifically 'Bypass 
 ExecutionPolicy', a defense evasion tactic included in the stockpile plugin. Reproduced here is the entire block of 
 the source yaml file:
-``` 
+```yaml 
 - id: 3864fd22-5c63-41c9-bdbc-a66b5ffa3f5e
   name: Bypass ExecutionPolicy
   description: Ensure the ExecutionPolicy is turned to Bypass
@@ -47,7 +47,7 @@ The second line, `name: Bypass ExecutionPolicy`, is the name for this ability. S
 The next four lines document the ATT&CK association for this ability. `tactic: defensive-evasion`, line 4, states 
 that this ability is part of the defense evasion category. The next three lines document the specific technique 
 employed in this particular ability:
-```
+```yaml
 technique:
   attack_id: T1064
   name: Scripting
@@ -60,7 +60,7 @@ Next, the ability needs to specify exactly what needs to be executed. For this a
 execution of a powershell script. This is denoted as `windows:` in the script, and the actual command is denoted as 
 `command:`, both under the `executors:` entry. CALDERA also supports bash execution, which can be configured using a 
 block similar to the one shown below:
-```
+```yaml
 executors:
     linux:
         command: whoami
@@ -68,7 +68,7 @@ executors:
 Finally, although not included in this particular ability, it is possible to include cleanup commands that run 
 automatically once a Chain mode operation completes, as well as reference scripts that perform more complex actions. 
 The way users can configure this is similar to the following:
-``` 
+```yaml
 executors:
     linux:
         command: testing.ps1 provided_argument_to_script
