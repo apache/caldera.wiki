@@ -42,7 +42,7 @@ Core services are defined as follows:
 Before we write our own plugin, let's look at a few initialize examples from existing plugins:
 
 ### Stockpile
-```
+```python 
 async def initialize(app, services):
     data_svc = services.get('data_svc')
     await data_svc.reload_database(adversaries='plugins/stockpile/adversaries.yml',
