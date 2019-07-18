@@ -54,7 +54,7 @@ async def initialize(app, services):
 The Stockpile plugin uses the data service to call reload_database, passing in an adversary profile file, a directory of abilities, a fact file and a planner definition. This has the effect of adding the aforementioned data into the database, making it available after CALDERA starts.
 
 ### 54ndc47
-```
+```python
 async def initialize(app, services):
     cat_api = SandApi(services=services)
     app.router.add_route('POST', '/sand/beacon', cat_api.beacon)
@@ -66,7 +66,7 @@ The 54ndc47 plugin creates a new instance of a SandApi class (which is defined e
 ## Writing the code
 
 Now it's time to fill in your own initialize function. Let's start by appending a new REST API endpoint to the server. When this endpoint is hit, we will direct the request to a new class (AbilityFetcher) and function (get_abilities). The full hook.py file now looks like:
-```
+```python
 from aiohttp import web
 
 name = 'Abilities'
