@@ -3,7 +3,7 @@
 Files can be uploaded to CALDERA by POST'ing a file to the /file/upload endpoint. Uploaded files will be put in the exfil_dir location specified in the [local.yml file](https://github.com/mitre/caldera/wiki/The-local.yml-file).
 
 ### Example
-```
+```bash
 curl -F 'data=@path/to/file' http://localhost:8888/file/upload
 ```
 
@@ -16,7 +16,7 @@ Files can also be downloaded indirectly through the [payload block of an ability
 > Additionally, the [54ndc47 plugin](https://github.com/mitre/caldera/wiki/Plugin:-sandcat) delivery commands utilize the file download endpoint to drop the agent on a host
 
 ### Example
-```
+```bash
 curl -X POST -H "file:wifi.sh" http://localhost:8888/file/download > wifi.sh
 ```
 
