@@ -7,7 +7,7 @@ Plugins are stored in the plugins directory. If a plugin is also listed in the l
 ## Creating the structure
 
 Start by creating a new directory called "abilities" in CALDERA's plugins directory. In this directory, create a hook.py file and ensure it looks like this:
-```
+```python
 name = 'Abilities'
 description = 'A sample plugin for demonstration purposes'
 address = None
