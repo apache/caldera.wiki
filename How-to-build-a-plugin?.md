@@ -95,7 +95,7 @@ Now that our initialize function is filled in, let's add the plugin to the local
 Now we have a usable plugin, but we want to make it more visually appealing. 
 
 Start by creating a "templates" directory inside your plugin directory (abilities). Inside the templates directory, create a new file called abilities.html. Ensure the content looks like:
-```
+```html
 <html>
 <head>
   <title>Abilities | Dashboard</title>
@@ -124,7 +124,7 @@ Start by creating a "templates" directory inside your plugin directory (abilitie
 Note how the header includes the shared CSS files from the GUI plugin. 
 
 Then, back in your hook.py file, let's fill in the address variable and ensure we return the new abilities.html page when a user requests 127.0.0.1/get/abilities. Here is the full hook.py:
-```
+```python
 from aiohttp_jinja2 import template
 
 
