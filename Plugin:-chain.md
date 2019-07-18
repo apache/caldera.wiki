@@ -5,7 +5,7 @@ The chain plugin adds two big pieces to CALDERA:
 
 Once this plugin is loaded, a new link will appear from the home page allowing you to click into the GUI. From there, you can work left-to-right to view and start operational tasks.
 
-You can find more information about how to create your own Chain mode abilities [here](https://github.com/mitre/caldera/wiki/Chain:-Ability).
+You can find more information about how to create your own Chain mode abilities [here](https://github.com/mitre/caldera/wiki/Chain:-Ability), as well as custom Chain mode adversaries [here](https://github.com/mitre/caldera/wiki/Chain:-Adversary).
 
 ***
 
