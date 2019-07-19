@@ -173,11 +173,12 @@ return [link for link in list(reversed(sorted(links, key=lambda k: k['score'])))
 The details on how the 'wait_for_phase' helper function is implemented are not particularly important, but in general, 
 the method waits for all links associated with a provided agent to be assigned a 'finish' status. 
 ```python 
-async def wait_for_phase(self, op_id, agent_id):
-    op = await self.data_svc.explode_operation(dict(id=op_id))
-    while next((lnk for lnk in op[0]['chain'] if lnk['host_id'] == agent_id and not lnk['finish']), False):
-        await asyncio.sleep(2)
-        op = await self.data_svc.explode_operation(dict(id=op_id))
+async def wait_for_phase(self, operation):
+    for member in operation['host_group']['agents']:
+        op = await self.data_svc.explode_operation(dict(id=operation['id']))
+        while next((lnk for lnk in op[0]['chain'] if lnk['host_id'] == member['id'] and not lnk['finish']), False):
+            await asyncio.sleep(3)
+            op = await self.data_svc.explode_operation(dict(id=operation['id']))
 ```
 Another useful helper function, `decode`, decrypts the base64'd command provided, and fills in the necessary server,
  group, and file data required for operation, based on the provided parameters. 
