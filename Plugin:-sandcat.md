@@ -43,6 +43,8 @@ GOOS=darwin go build -ldflags="-s -w" sandcat.go
 
 Then, move the exeuctable(s) to the stockpile plugin's payload directory, so it can be downloaded via the [/file/download endpoint](https://github.com/mitre/caldera/wiki/File-upload-&-download).
 
+## Custom Agents
+If you are interested in building your own custom alternative to sandcat, see the agent guide [here](https://github.com/mitre/caldera/wiki/Agents:-A-Guide).
 ***
 
 [Plugin: caltack](https://github.com/mitre/caldera/wiki/Plugin:-caltack)
