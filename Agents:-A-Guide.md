@@ -1,8 +1,7 @@
 ## Endpoint Agent Guide
-In order to interact with any target machines, CALDERA requires an endpoint agent to be running on 
-those machines. In Chain mode, the standard agent is known as 54ndc47, or Sandcat, which is a simple execution agent 
-that communicates with the CALDERA server via base64'd json, and executes simple command line blurbs. This 
-guide goes into the interfaces involved with endpoint agents from the standpoint of the existing Sandcat variant, documenting the critical functionality necessary when implementing custom endpoint agents in order to properly interface with Chain mode.
+CALDERA requires an endpoint agent to be running on target machines. In Chain mode, the default agent is 54ndc47, aka Sandcat, which is a simple execution agent that communicates with the CALDERA server via base64'd json and executes simple command line blurbs. 
+
+This guide goes into the interfaces involved with endpoint agents from the standpoint of the existing Sandcat variant, documenting the critical functionality necessary when implementing custom endpoint agents in order to properly interface with Chain mode.
 
 ### Key Framework
 The Sandcat API, as it currently exists, contains two endpoints. The breakdown is shown here, with the individual 
