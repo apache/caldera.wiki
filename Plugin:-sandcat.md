@@ -39,8 +39,6 @@ GOOS=linux go build -ldflags="-s -w" sandcat.go
 GOOS=darwin go build -ldflags="-s -w" sandcat.go
 ```
 
-## Custom Agents
-If you are interested in building your own custom alternative to sandcat, see the agent guide [here](https://github.com/mitre/caldera/wiki/Agents:-A-Guide).
 ***
 
 [Plugin: caltack](https://github.com/mitre/caldera/wiki/Plugin:-caltack)
