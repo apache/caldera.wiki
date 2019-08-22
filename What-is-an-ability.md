@@ -82,7 +82,7 @@ There are currently 3 named parsers:
 2. **json**: the script should contain a key you want to parse the value out of. If the JSON is nested, use comma-separated keys (level1,level2,level3)
 3. **line**: the script should be an empty string. Using this parser, CALDERA will ignore the script field and "parse" each line of the output as a separate fact.
 
-Abilities can also make use of two CALDERA REST API endpoints, [file upload and file download](https://github.com/mitre/caldera/wiki/File-upload-&-download).
+Abilities can also make use of two CALDERA REST API endpoints, [file upload and file download](https://github.com/mitre/caldera/wiki/File-upload-and-download).
 
 ***
 
