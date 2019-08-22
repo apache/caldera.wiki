@@ -7,4 +7,4 @@ Feel free to contribute wiki pages back to us if we're missing something useful.
 
 ***
 
-[What is an agent?](https://github.com/mitre/caldera/wiki/What-is-an-agent%3F)
+[What is an agent?](https://github.com/mitre/caldera/wiki/What-is-an-agent)
