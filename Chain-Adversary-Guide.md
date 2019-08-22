@@ -1,7 +1,7 @@
 ## Chain Adversary Guide
 This guide focuses on the steps involved in creating a custom adversary for use in CALDERA's Chain mode. All Chain 
 mode adversaries can be loaded from a yaml file during startup, or created and edited directly in the Chain mode web 
-UI. Adversaries within Chain mode utilize Chain mode [Abilities](https://github.com/mitre/caldera/wiki/Chain:-Ability) in order to accomplish goals in phases, and are limited only by the available techniques contained with those Abilities. 
+UI. Adversaries within Chain mode utilize Chain mode [Abilities](https://github.com/mitre/caldera/wiki/Chain-Ability-Guide) in order to accomplish goals in phases, and are limited only by the available techniques contained with those Abilities. 
 
 ### Key Framework
 Every adversary within Chain mode has a basic template that allows them to be properly utilized by the chosen planner.
