@@ -86,4 +86,4 @@ Abilities can also make use of two CALDERA REST API endpoints, [file upload and 
 
 ***
 
-[What is a fact?](https://github.com/mitre/caldera/wiki/What-is-a-fact%3F)
+[What is a fact?](https://github.com/mitre/caldera/wiki/What-is-a-fact)
