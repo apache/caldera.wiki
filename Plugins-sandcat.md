@@ -45,4 +45,4 @@ GOOS=darwin go build -ldflags="-s -w" sandcat.go
 
 ***
 
-[Plugin: caltack](https://github.com/mitre/caldera/wiki/Plugin:-caltack)
+[Plugin: caltack](https://github.com/mitre/caldera/wiki/Plugins-caltack)
