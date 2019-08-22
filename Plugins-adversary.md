@@ -4,4 +4,4 @@ If you are interested in writing your own Adversary mode techniques, please see 
 
 ***
 
-[Plugin: ssl](https://github.com/mitre/caldera/wiki/Plugin:-ssl)
+[Plugin: ssl](https://github.com/mitre/caldera/wiki/Plugins-ssl)
