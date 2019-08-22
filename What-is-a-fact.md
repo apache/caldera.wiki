@@ -11,4 +11,4 @@ A fact source is a collection of facts that you have grouped together. A fact so
 
 ***
 
-[What is an adversary?](https://github.com/mitre/caldera/wiki/What-is-an-adversary%3F)
+[What is an adversary?](https://github.com/mitre/caldera/wiki/What-is-an-adversary)
