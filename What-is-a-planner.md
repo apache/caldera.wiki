@@ -11,4 +11,4 @@ CALDERA ships with a default planner, sequential. During each phase of the opera
 If you are interested in creating your own planner, or are interested in a breakdown of the sequential planner, see the planner [guide](https://github.com/mitre/caldera/wiki/Planners:-A-Guide).
 ***
 
-[What is an operation?](https://github.com/mitre/caldera/wiki/What-is-an-operation%3F)
+[What is an operation?](https://github.com/mitre/caldera/wiki/What-is-an-operation)
