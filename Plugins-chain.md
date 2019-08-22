@@ -9,4 +9,4 @@ You can find more information about how to create your own Chain mode abilities 
 
 ***
 
-[Plugin: adversary](https://github.com/mitre/caldera/wiki/Plugin:-adversary)
+[Plugin: adversary](https://github.com/mitre/caldera/wiki/Plugins-adversary)
