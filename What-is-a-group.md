@@ -6,4 +6,4 @@ During an operation, if an agent laterally moves to another computer, it will au
 
 ***
 
-[What is an ability?](https://github.com/mitre/caldera/wiki/What-is-an-ability%3F)
+[What is an ability?](https://github.com/mitre/caldera/wiki/What-is-an-ability)
