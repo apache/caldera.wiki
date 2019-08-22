@@ -31,11 +31,12 @@ the source yaml file:
   technique:
     attack_id: T1064
     name: Scripting
-  executors:
+  platforms:
     windows:
-      command: |
-        $shell = New-Object -ComObject Wscript.Shell
-        Set-ExecutionPolicy Bypass | echo $shell.sendkeys("Y`r`n")
+      psh:
+        command: |
+          $shell = New-Object -ComObject Wscript.Shell
+          Set-ExecutionPolicy Bypass | echo $shell.sendkeys("Y`r`n")
 ``` 
 The first line here, `id: 3864fd22-5c63-41c9-bdbc-a66b5ffa3f5e`, is a randomly chosen unique ID (uuid) used to index 
 this ability. When writing your own abilities, this value should be chosen to be unique across the others within 
@@ -58,19 +59,21 @@ at https://attack.mitre.org/techniques/T1064.
 
 Next, the ability needs to specify exactly what needs to be executed. For this ability, the design calls for the 
 execution of a powershell script. This is denoted as `windows:` in the script, and the actual command is denoted as 
-`command:`, both under the `executors:` entry. CALDERA also supports bash execution, which can be configured using a 
+`command:`, both under the `platforms:` entry. CALDERA also supports bash execution, which can be configured using a 
 block similar to the one shown below:
 ```yaml
-executors:
+platforms:
     linux:
+      sh:
         command: whoami
 ```
 Finally, although not included in this particular ability, it is possible to include cleanup commands that run 
 automatically once a Chain mode operation completes, as well as reference scripts that perform more complex actions. 
 The way users can configure this is similar to the following:
 ```yaml
-executors:
+platforms:
     linux:
+      sh:
         command: testing.ps1 provided_argument_to_script
         cleanup: ls
         payload: testing.ps1
