@@ -4,4 +4,4 @@ CALDERA includes a plugin, [Sandcat](https://github.com/mitre/caldera/wiki/Plugi
 
 ***
 
-[What is a group?](https://github.com/mitre/caldera/wiki/What-is-a-group%3F)
+[What is a group?](https://github.com/mitre/caldera/wiki/What-is-a-group)
