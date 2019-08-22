@@ -15,7 +15,7 @@ information required is as follows:
 |description| a description for this ability                                                    |
 |tactic     | the associated ATT&CK tactic for this ability                                     |
 |technique  | the associated ATT&CK technique for this ability (both ATT&CK ID and name)        |
-|executors  | the platforms this ability should run on (this requires both platform and command)|
+|platforms  | the platforms this ability should run on (this requires both platform and command)|
 
 In order for a ability to be cleanly loaded, the ability files need to be stored in a location CALDERA will check 
 for, such as the Stockpile plugin's abilities directory. 
