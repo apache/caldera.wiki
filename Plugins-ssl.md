@@ -7,4 +7,4 @@ CALDERA will **only** be available at https://[YOUR_IP]:443 when using this plug
 
 ***
 
-[Plugin: stockpile](https://github.com/mitre/caldera/wiki/Plugin:-stockpile)
+[Plugin: stockpile](https://github.com/mitre/caldera/wiki/Plugins-stockpile)
