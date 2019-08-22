@@ -6,4 +6,4 @@ The GUI plugin adds the basic building blocks of a web application on top of the
 
 ***
 
-[Plugin: chain](https://github.com/mitre/caldera/wiki/Plugin:-chain)
+[Plugin: chain](https://github.com/mitre/caldera/wiki/Plugins-chain)
