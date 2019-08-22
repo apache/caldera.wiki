@@ -22,4 +22,4 @@ curl -X POST -H "file:wifi.sh" http://localhost:8888/file/download > wifi.sh
 
 ***
 
-[What is a plugin?](https://github.com/mitre/caldera/wiki/What-is-a-plugin%3F)
+[What is a plugin?](https://github.com/mitre/caldera/wiki/What-is-a-plugin)
