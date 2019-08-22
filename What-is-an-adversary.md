@@ -8,4 +8,4 @@ Adversaries can be built either through the GUI or by updating the adversaries.y
 
 ***
 
-[What is a planner?](https://github.com/mitre/caldera/wiki/What-is-a-planner%3F)
+[What is a planner?](https://github.com/mitre/caldera/wiki/What-is-a-planner)
