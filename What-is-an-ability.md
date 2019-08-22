@@ -1,6 +1,6 @@
 An ability is a specific ATT&CK technique implementation (procedure). Abilities are stored in YML format and are loaded into CALDERA each time it starts. 
 
-All abilities are stored inside the [Stockpile plugin](https://github.com/mitre/caldera/wiki/Plugin:-stockpile), along with [adversary](https://github.com/mitre/caldera/wiki/What-is-an-adversary%3F) profiles which use them. 
+All abilities are stored inside the [Stockpile plugin](https://github.com/mitre/caldera/wiki/Plugins-stockpile), along with [adversary](https://github.com/mitre/caldera/wiki/What-is-an-adversary) profiles which use them. 
 
 Here is a sample ability:
 ```
