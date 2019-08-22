@@ -11,4 +11,4 @@ A plugin can add nearly any new functionality/features to CALDERA by using the t
 
 ***
 
-[Plugin: gui](https://github.com/mitre/caldera/wiki/Plugin:-gui)
+[Plugin: gui](https://github.com/mitre/caldera/wiki/Plugins-gui)
