@@ -23,9 +23,10 @@ Here is a sample ability:
           #{files}/wifi.sh scan
         payload: wifi.sh
     windows:
-      command: |
-        #{files}\wifi.ps1 -Scan
-      payload: wifi.ps1
+      psh,pwsh:
+        command: |
+          #{files}\wifi.ps1 -Scan
+        payload: wifi.ps1
 ```
 
 Things to note:
