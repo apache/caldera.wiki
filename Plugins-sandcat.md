@@ -33,6 +33,7 @@ When deploying a 54ndc47 agent, note that there are two parameters used when you
 
 * **Server**: This is the location of CALDERA. The agent must have connectivity to this host/port. 
 * **Group**: This is the group name that you would like the agent to join when it starts. The group does not have to exist.
+* **Executor**: The type of execution engine to use. On MacOS and Linux, sh is the only option (and the default if this parameter is not passed in). On Windows, psh (PowerShell), cmd (command prompt) and pwsh (open-source PowerShell core) are the options, with psh the default.
 
 ## Updating the agent
 
