@@ -2,3 +2,4 @@ The caltack plugin adds the public MITRE ATT&CK website to CALDERA. This is usef
 
 After loading this plugin and restarting, the ATT&CK website is available from the CALDERA home page. Not all parts of the ATT&CK website will be available - but we aim to keep those pertaining to tactics and techniques accessible.
 
+[Plugins: Terminal](https://github.com/mitre/caldera/wiki/Plugins-terminal)
