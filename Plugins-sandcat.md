@@ -39,9 +39,9 @@ When deploying a 54ndc47 agent, note that there are two parameters used when you
 
 The 54ndc47 agent is compiled dynamically upon request (through the /file/download endpoint) as long as GoLang is installed on the server. Alternatively, you can compile the agent yourself by running one of the following commands:
 ```
-GOOS=windows go build -ldflags="-s -w" sandcat.go
-GOOS=linux go build -ldflags="-s -w" sandcat.go
-GOOS=darwin go build -ldflags="-s -w" sandcat.go
+GOOS=windows go build -o ../payloads/sandcat.go-windows -ldflags="-s -w" sandcat.go
+GOOS=linux go build -o ../payloads/sandcat.go-linux -ldflags="-s -w" sandcat.go
+GOOS=darwin go build -o ../payloads/sandcat.go-darwin -ldflags="-s -w" sandcat.go
 ```
 
 ***
