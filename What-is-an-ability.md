@@ -11,15 +11,17 @@ Here is a sample ability:
   technique:
     attack_id: T1016
     name: System Network Configuration Discovery
-  executors:
+  platforms:
     darwin:
-      command: |
-        #{files}/wifi.sh scan
-      payload: wifi.sh
+      sh:
+        command: |
+          #{files}/wifi.sh scan
+        payload: wifi.sh
     linux:
-      command: |
-        #{files}/wifi.sh scan
-      payload: wifi.sh
+      sh:
+        command: |
+          #{files}/wifi.sh scan
+        payload: wifi.sh
     windows:
       command: |
         #{files}\wifi.ps1 -Scan
@@ -29,9 +31,11 @@ Here is a sample ability:
 Things to note:
 * Each ability has a random UUID id
 * Each ability requires a name, description, ATT&CK tactic and technique information
-* Each ability requires an executors list, which should contain at least 1 block for a supported operating system (platform). Currently, abilities can be created for darwin, linux or windows. 
+* Each ability requires a platforms list, which should contain at least 1 block for a supported operating system (platform). Currently, abilities can be created for darwin, linux or windows. 
 
-Each executor block consists of a:
+For each platform, there should be a list of executors. Currently Darwin and Linux platforms can use sh and Windows can use psh (PowerShell), cmd (command prompt) or pwsh (open-source PowerShell core).
+
+Each platform block consists of a:
 * command (required)
 * payload (optional)
 * cleanup (optional)
