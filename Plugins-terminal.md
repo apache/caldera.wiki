@@ -10,4 +10,6 @@ When starting a session, a reverse-shell is downloaded and started on the agent,
 
 When entering a session, a new "ZeroShell" is spun up (the terminal prompt should turn purple) and the operator is now "inside" the client machine with regular terminal access.
 
+***
+
 [Plugins: Mock](https://github.com/mitre/caldera/wiki/Plugins-mock)
