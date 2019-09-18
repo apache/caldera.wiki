@@ -32,7 +32,24 @@ You can create or edit adversaries by sending a name string, description string,
 {"index":"core_adversary", "name":name,"description":description, "phases":abilities, 'i': identifier}
 ```
 
-### POST
+You can create new operations by sending a request with the following:
+```
+{
+   "index":"core_operation",
+   "name": name,
+   "group": group,
+   "adversary_id": adversary_uuid
+}
+```
+
+You can create a new fact by sending a request with the following:
+```
+{
+   "index":"core_fact",
+   "property":property,
+   "value":value
+}
+```
 
 ***
 
