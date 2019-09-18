@@ -51,6 +51,28 @@ You can create a new fact by sending a request with the following:
 }
 ```
 
+## POST
+
+You can execute a POST request to get details about the following database tables:
+```
+core_adversary
+core_ability
+core_operation
+core_agent
+core_result
+```
+
+A request would need the following POST data, which would read all data from the given tableName:
+```
+{"index": tableName}
+```
+
+Optionally, you can pass a key/value pair to filter your results. A sample request to view a specific adversary, by the adversary_id column, would look like:
+```
+{"index": "core_adversary", "adversary_id": adversaryUUID}
+```
+
+
 ***
 
 [Plugin: adversary](https://github.com/mitre/caldera/wiki/Plugins-adversary)
