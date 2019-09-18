@@ -27,7 +27,7 @@ You can create or edit abilities by sending a YML text blob, as the following ex
 {"index": "core_ability", "ability_id": "b1a61349-767a-4649-93ee-2a1b231807ff", "file_contents": abilityYmlString}
 ```
 
-You can create or edit adversaries by sending a name string, description string, list of abilities and, optionally, the UUID identifier of an existing adversary (if you want to edit vs create):
+You can create or edit adversaries by sending a name string, description string, list of abilities and, optionally, the UUID identifier of an existing adversary (if you want to edit vs create). This will create or edit the adversary YML file on disk, as well as persist the adversary in the database so it will be immediately usable::
 ```
 {"index":"core_adversary", "name":name,"description":description, "phases":abilities, 'i': identifier}
 ```
