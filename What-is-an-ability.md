@@ -68,16 +68,17 @@ Cleanup is not needed for abilities, like above, which download files through th
   technique:
     attack_id: T1003
     name: discovery
-  executors:
+  platforms:
     windows:
-      command: |
-        Import-Module .\PowerView.ps1 -Verbose -Force;
-        Get-NetComputer;
-      payload: PowerView.ps1
-      parser:
-        name: regex
-        property: host.host.fqdn
-        script: '[\S]+'
+      psh:
+        command: |
+          Import-Module .\PowerView.ps1 -Verbose -Force;
+          Get-NetComputer;
+        payload: PowerView.ps1
+        parser:
+          name: regex
+          property: host.host.fqdn
+          script: '[\S]+'
 ```
 
 A parser block requires a name, property and script. Here's how you can read this: the command will be passed through the regex script, resulting in a list of host.host.fqdn facts. The resulting list of facts can then be used inside other abilities via variables.
