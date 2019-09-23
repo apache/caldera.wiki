@@ -15,17 +15,17 @@ Here is a sample ability:
     darwin:
       sh:
         command: |
-          #{files}/wifi.sh scan
+          ./wifi.sh scan
         payload: wifi.sh
     linux:
       sh:
         command: |
-          #{files}/wifi.sh scan
+          ./wifi.sh scan
         payload: wifi.sh
     windows:
       psh,pwsh:
         command: |
-          #{files}\wifi.ps1 -Scan
+          .\wifi.ps1 -Scan
         payload: wifi.ps1
 ```
 
