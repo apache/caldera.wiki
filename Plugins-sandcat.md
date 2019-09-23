@@ -44,6 +44,8 @@ GOOS=linux go build -o ../payloads/sandcat.go-linux -ldflags="-s -w" sandcat.go
 GOOS=darwin go build -o ../payloads/sandcat.go-darwin -ldflags="-s -w" sandcat.go
 ```
 
+> There is a script at the root of this plugin called update-agents.sh, which runs the above commands. 
+
 ***
 
 [Plugin: caltack](https://github.com/mitre/caldera/wiki/Plugins-caltack)
