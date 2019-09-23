@@ -71,7 +71,7 @@ Cleanup is not needed for abilities, like above, which download files through th
   executors:
     windows:
       command: |
-        Import-Module #{files}\PowerView.ps1 -Verbose -Force;
+        Import-Module .\PowerView.ps1 -Verbose -Force;
         Get-NetComputer;
       payload: PowerView.ps1
       parser:
