@@ -47,6 +47,7 @@ Each platform block consists of a:
 * #{server} references the FQDN of the CALDERA server itself. Because every agent may know the location of CALDERA differently, using the #{server} variable allows you to let the system determine the correct location of the server.
 * #{group} is the group a particular agent is a part of. This variable is mainly useful for lateral movement, where your command can start an agent within the context of the agent starting it. 
 * #{location} is the location of the agent on the client file system. 
+* #{paw} is the unique identifier - or paw print - of the agent
 
 Global variables can be identified quickly because they will be single words.
 
