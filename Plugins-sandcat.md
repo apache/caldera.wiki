@@ -29,11 +29,11 @@ Once the agent is running, it should show log messages when it beacons into CALD
 
 ## Options
 
-When deploying a 54ndc47 agent, note that there are two parameters used when you start the executable:
+When deploying a 54ndc47 agent, there are optional parameters you can use when you start the executable:
 
 * **Server**: This is the location of CALDERA. The agent must have connectivity to this host/port. 
-* **Group**: This is the group name that you would like the agent to join when it starts. The group does not have to exist.
-* **Executors**: The type of execution engine to use. On MacOS and Linux, sh is the only option (and the default if this parameter is not passed in). On Windows, psh (PowerShell), cmd (command prompt) and pwsh (open-source PowerShell core) are the options, with psh the default.
+* **Group**: This is the group name that you would like the agent to join when it starts. The group does not have to exist. A default group of my_group will be used if none is passed in.
+* **Executors**: A comma-separated list of execution engines to use. On MacOS and Linux, sh is the only option (and the default if this parameter is not passed in). On Windows, psh (PowerShell), cmd (command prompt) and pwsh (open-source PowerShell core) are the options, with psh the default.
 
 ## Updating the agent
 
