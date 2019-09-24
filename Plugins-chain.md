@@ -9,6 +9,8 @@ You can find more information about how to create your own Chain mode abilities 
 
 ## HTTP REST API options
 
+Send requests to /plugin/chain/rest
+
 ### DELETE
 
 Any row(s) can be deleted from the CALDERA database by sending an HTTP/DELETE request with the table name as the index and the matching criteria to delete as another key pair. 
