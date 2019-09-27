@@ -47,11 +47,13 @@ You can create new operations by sending a request with the following:
    "name": name,
    "group": group,
    "adversary_id": 1
+   "planner": 1,
+   "state": "running"
 }
 ```
 A curl example would look like:
 ```
-curl -X PUT -H "Content-Type: application/json" -d '{"index": "core_operation", "name": "test_operation", "group": "my_group", "adversary_id": 1}' http://localhost:8888/plugin/chain/rest
+curl -X PUT -H "Content-Type: application/json" -d '{"index": "core_operation", "name": "test_operation", "group": "my_group", "adversary_id": 1, "planner": 1, "state": "running"}' http://localhost:8888/plugin/chain/rest
 ```
 
 #### Facts
