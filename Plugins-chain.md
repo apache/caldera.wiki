@@ -9,10 +9,7 @@ You can find more information about how to create your own Chain mode abilities 
 
 ## HTTP REST API options
 
-Send all requests to /plugin/chain/rest. You will need to ensure your client authenticates with the CALDERA server by sending a POST request to the /enter endpoint with a plaintext username and password. A cURL example of this looks like:
-```
-curl -X POST -d "username=admin&password=admin" http://localhost:8888/enter
-```
+Send all requests to /plugin/chain/rest. You will need to pass in an API key via the API_KEY header. This key should match the value in the local.yml file.
 
 ### DELETE
 
@@ -56,7 +53,7 @@ You can create new operations by sending a request with the following:
 ```
 A curl example would look like:
 ```
-curl -X PUT -H "Content-Type: application/json" -d '{"index": "core_operation", "name": "test_operation", "group": "my_group", "adversary_id": 1, "planner": 1, "state": "running"}' http://localhost:8888/plugin/chain/rest
+curl -X PUT -H "API_KEY: ADMIN123" -H "Content-Type: application/json" -d '{"index": "core_operation", "name": "test_operation", "group": "my_group", "adversary_id": 1, "planner": 1, "state": "running"}' http://localhost:8888/plugin/chain/rest
 ```
 
 #### Facts
