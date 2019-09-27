@@ -24,15 +24,21 @@ Example of deleting the row ID 5 from the core_agent table:
 
 You can create or edit data in the CALDERA database by sending PUT requests. 
 
+#### Abilities
+
 You can create or edit abilities by sending a YML text blob, as the following example shows. This will create or edit the ability YML file on disk, as well as persist the ability in the database so it will be immediately usable:
 ```
 {"index": "core_ability", "ability_id": "b1a61349-767a-4649-93ee-2a1b231807ff", "file_contents": abilityYmlString}
 ```
 
+#### Adversaries 
+
 You can create or edit adversaries by sending a name string, description string, list of abilities and, optionally, the UUID identifier of an existing adversary (if you want to edit vs create). This will create or edit the adversary YML file on disk, as well as persist the adversary in the database so it will be immediately usable::
 ```
 {"index":"core_adversary", "name":name,"description":description, "phases":abilities, 'i': identifier}
 ```
+
+#### Operations 
 
 You can create new operations by sending a request with the following:
 ```
@@ -47,6 +53,8 @@ A curl example would look like:
 ```
 curl -X PUT -H "Content-Type: application/json" -d '{"index": "core_operation", "name": "test_operation", "group": "my_group", "adversary_id": 1}' http://localhost:8888/plugin/chain/rest
 ```
+
+#### Facts
 
 You can create a new fact by sending a request with the following:
 ```
