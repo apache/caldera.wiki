@@ -85,7 +85,7 @@ A request would need the following POST data, which would read all data from the
 
 Optionally, you can pass a key/value pair to filter your results. A sample request to view a specific adversary, by the adversary_id column, would look like:
 ```
-{"index": "core_adversary", "adversary_id": adversaryUUID}
+{"index": "core_adversary", "adversary_id": 1}
 ```
 
 
