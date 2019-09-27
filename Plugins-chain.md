@@ -40,8 +40,12 @@ You can create new operations by sending a request with the following:
    "index":"core_operation",
    "name": name,
    "group": group,
-   "adversary_id": adversary_uuid
+   "adversary_id": 1
 }
+```
+A curl example would look like:
+```
+curl -X PUT -H "Content-Type: application/json" -d '{"index": "core_operation", "name": "test_operation", "group": "my_group", "adversary_id": 1}' http://localhost:8888/plugin/chain/rest
 ```
 
 You can create a new fact by sending a request with the following:
