@@ -9,7 +9,10 @@ You can find more information about how to create your own Chain mode abilities 
 
 ## HTTP REST API options
 
-Send all requests to /plugin/chain/rest. You will need to ensure your client authenticates with the CALDERA server by sending a POST request to the /enter endpoint with a plaintext username and password.
+Send all requests to /plugin/chain/rest. You will need to ensure your client authenticates with the CALDERA server by sending a POST request to the /enter endpoint with a plaintext username and password. A cURL example of this looks like:
+```
+curl -X POST -d "username=admin&password=admin" http://localhost:8888/enter
+```
 
 ### DELETE
 
