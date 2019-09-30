@@ -23,7 +23,7 @@ $url="http://localhost:8888/file/download";$wc=New-Object System.Net.WebClient;$
 
 **Windows / Command Prompt**:
 ```
-while($true) {$url="http://localhost:8888/file/download";$wc=New-Object System.Net.WebClient;$wc.Headers.add("platform","windows");$wc.Headers.add("file","sandcat.go");$output="C:\Users\Public\sandcat.exe";$wc.DownloadFile($url,$output);cmd.exe /c C:\Users\Public\sandcat.exe -server http://localhost:8888 -group my_group -executor cmd; sleep 60}
+$url="http://localhost:8888/file/download";$wc=New-Object System.Net.WebClient;$wc.Headers.add("platform","windows");$wc.Headers.add("file","sandcat.go");$output="C:\Users\Public\sandcat.exe";$wc.DownloadFile($url,$output);cmd.exe /c C:\Users\Public\sandcat.exe -server http://localhost:8888 -group my_group -executor cmd;
 ```
 Once the agent is running, it should show log messages when it beacons into CALDERA.
 
