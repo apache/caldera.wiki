@@ -11,3 +11,7 @@ Check that the firewall is open, allowing network connections, between the remot
 ### I'm seeing issues in the browser - things don't seem right!
 
 Are you using Google Chrome? This is our only supported/tested browser. All other ones are use-at-your-own-risk.
+
+### I see a 404 when I try to download conf.yml!
+
+The conf.yml file is only relevant to pre-CALDERA 2.0. You should go to the README page and follow the instructions to run one of the missions. 
