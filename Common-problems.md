@@ -1,6 +1,6 @@
 ### I'm getting an error starting the application!
 
-You likely have a misalignment between the core code and the plugin repositories. This is typically caused by doing a "git pull" on one of the repositories and not the others. If you see this error, you should re-clone CALDERA (recursively, of course) and ensure you pull the latest stable version.
+You likely have a misalignment between the core code and the plugin repositories. This is typically caused by doing a "git pull" on one of the repositories and not the others. If you see this error, you should re-clone the latest stable version of CALDERA (recursively, of course).
 
 Another common reason for this is running CALDERA from < Python 3.5.3.
 
