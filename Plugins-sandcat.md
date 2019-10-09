@@ -46,7 +46,9 @@ GOOS=linux go build -o ../payloads/sandcat.go-linux -ldflags="-s -w" sandcat.go
 GOOS=darwin go build -o ../payloads/sandcat.go-darwin -ldflags="-s -w" sandcat.go
 ```
 
-There is a script at the root of this plugin called update-agents.sh, which runs the above commands. For Windows computers, we assume 64-bit. If you are running 32-bit Windows, you'll want to compile the agent specifically for this. You can do this by running the following command before you run the compile command:
+> There is a script at the root of this plugin called update-agents.sh, which runs the above commands. 
+
+For Windows computers, we assume 64-bit. If you are running 32-bit Windows, you'll want to compile the agent specifically for this. You can do this by running the following command before you run the compile command:
 ```
 set GOARCH=386  
 ```
