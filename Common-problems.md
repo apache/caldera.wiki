@@ -8,6 +8,8 @@ Another common reason for this is running CALDERA from < Python 3.5.3.
 
 Check that the firewall is open, allowing network connections, between the remote computer running the agent and the server itself. Also, ensure you are serving CALDERA on all interfaces (0.0.0.0). 
 
+Still seeing an issue? If you are running the agent on Windows, our default agent assumes it is a 64-bit system. If you are running 32-bit, you'll need to recompile the Windows agent to use it. 
+
 ### I'm seeing issues in the browser - things don't seem right!
 
 Are you using Google Chrome? This is our only supported/tested browser. All other ones are use-at-your-own-risk.
