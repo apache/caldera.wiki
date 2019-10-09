@@ -20,4 +20,4 @@
 ### I ran an adversary and it didn't do everything!
 
 1. Check each ability on the adversary profile. It should show an icon for which operating system it runs on. Match this up with the operating systems of your agents. These are the only abilities an operation will attempt to run.
-2. Look at each ability command. If there is a variable inside - shown by #{} syntax - the ability will need to be "unlocked" by another ability, in a prior phase, before it can run. 
+2. Look at each ability command. If there is a variable inside - shown by #{} syntax - the ability will need to be ["unlocked" by another ability](https://github.com/mitre/caldera/wiki/What-is-an-ability), in a prior phase, before it can run. 
