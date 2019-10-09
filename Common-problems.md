@@ -17,7 +17,7 @@
 
 1. The conf.yml file is only relevant to pre-CALDERA 2.0. You should go to the README page and follow the instructions to run one of the missions. 
 
-### I ran an adversary and it didn't do everything it said!
+### I ran an adversary and it didn't do everything!
 
 1. Check each ability on the adversary profile. It should show an icon for which operating system it runs on. Match this up with the operating systems of your agents. These are the only abilities an operation will attempt to run.
 2. Look at each ability command. If there is a variable inside - shown by #{} syntax - the ability will need to be "unlocked" by another ability, in a prior phase, before it can run. 
