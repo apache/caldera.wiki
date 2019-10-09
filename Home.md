@@ -5,6 +5,8 @@ CALDERA documentation can be used one of two ways:
 
 Feel free to contribute wiki pages back to us if we're missing something useful.
 
+Seeing an issue right now? Check out [common problems](https://github.com/mitre/caldera/wiki/Common-problems) Q&A.
+
 ***
 
 [What is an agent?](https://github.com/mitre/caldera/wiki/What-is-an-agent)
