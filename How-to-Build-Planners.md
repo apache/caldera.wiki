@@ -75,8 +75,8 @@ class LogicalPlanner:
             agent = await self.data_svc.dao.get('core_agent', dict(id=member['agent_id']))
             for l in await self.planning_svc.select_links(operation, agent[0], phase):
                 l.pop('rewards', [])
-                await self.data_svc.dao.create('core_chain', l)
-            await self.planning_svc.wait_for_phase(operation['id'], agent[0]['id'])
+                await self.agent_svc.perform_action(l)
+            await self.planning_svc.wait_for_phase(operation)
 ```
 
 The first method of this class, `init`, handles the initialization of the planner, and the parameters are discussed 
@@ -99,7 +99,7 @@ starting point of 'execution' and terminating point of saving each link (`create
             --> per agent <-------------------------
                     |                |              |
                     |                V              |
-                    --> (planning_svc).select_links ---> (data_svc).create
+                    --> (planning_svc).select_links ---> (agent_svc).perform_action
 ```
 
 The entry point for the planner, 'execution', is very straightforward. It simply iterates through the available 
@@ -112,8 +112,8 @@ async def execute(self, operation, phase):
         agent = await self.data_svc.dao.get('core_agent', dict(id=member['agent_id']))
         for l in await self.planning_svc.select_links(operation, agent[0], phase):
             l.pop('rewards', [])
-            await self.data_svc.dao.create('core_chain', l)
-        await self.planning_svc.wait_for_phase(operation['id'], agent[0]['id'])
+            await self.agent_svc.dao.create(l)
+        await self.planning_svc.wait_for_phase(operation)
 ```
 
 #### Planning Service
