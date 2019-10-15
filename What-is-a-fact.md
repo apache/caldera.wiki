@@ -11,6 +11,8 @@ As hinted above, when CALDERA runs abilities, it scans the command and cleanup i
 
 A fact source is a collection of facts that you have grouped together. A fact source can be applied to an operation when you start it, which gives the operation facts to fill in variables with. Fact sources can be created manually by updating the facts.yml in the Stockpile plugin.
 
+To set boundaries on facts and which values can be used see: [rules](https://github.com/mitre/caldera/wiki/What-is-a-rule)
+
 ***
 
 [What is an adversary?](https://github.com/mitre/caldera/wiki/What-is-an-adversary)
