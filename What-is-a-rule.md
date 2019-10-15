@@ -15,4 +15,4 @@ rules:
     fact: file.sensitive.extension
     match: txt
 ```
-In this example the outcome is that only the txt file extension will be used.
+In this example only the txt file extension will be used.
