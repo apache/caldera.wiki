@@ -19,7 +19,9 @@ rules:
 ```
 In this example only the txt file extension will be used. Note that the ALLOW action for txt supersedes the DENY for all, as the ALLOW rule is listed later in the policy. If the ALLOW rule was listed first, and the DENY rule second, then all values (including txt) for file.sensitive.extension would be discarded.
 
+### Subnets
 Rules can also match against subnets.
+
 **Subnet Example**
 ```
   - action: DENY
