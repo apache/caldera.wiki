@@ -18,3 +18,15 @@ rules:
     match: txt
 ```
 In this example only the txt file extension will be used. Note that the ALLOW action for txt supersedes the DENY for all, as the ALLOW rule is listed later in the policy. If the ALLOW rule was listed first, and the DENY rule second, then all values (including txt) for file.sensitive.extension would be discarded.
+
+Rules can also match against subnets.
+**Subnet Example**
+```
+  - action: DENY
+    fact: my.host.ip
+    match: .*
+  - action: ALLOW
+    fact: my.host.ip
+    match: 10.245.112.0/24
+```
+In this example, the rules would permit caldera to only operate within the 10.245.112.1 to 10.245.112.254 range
