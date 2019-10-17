@@ -61,28 +61,7 @@ You can use these global variables freely and they will be filled in before the 
 
 Cleanup is not needed for abilities, like above, which download files through the payload block. Upon an operation completing, all payload files will be removed from the client (agent) computers.
 
-**Parsers**: A list of parsing modules which can parse the output of the command into new facts. Let's look at an example snippet of an ability that uses a parser:
-```
-    darwin:
-      sh:
-        command: |
-          find /Users -name '*.#{file.sensitive.extension}' -type f -not -path '*/\.*' 2>/dev/null
-        parsers:
-          plugins.stockpile.app.parsers.basic:
-            - source: host.file.sensitive
-              edge: has_extension
-              target: file.sensitive.extension
-```
-
-A parser is identified by the module which contains the code to parse the command's output. The parser can contain: 
-
-**Source** (required): A fact to create for any matches from the parser
-
-**Edge** (optional): A relationship between the source and target. This should be a string.
-
-**Target** (optional): A fact to create which the source connects too.
-
-In the above example, the output of the command will be sent through the plugins.stockpile.app.parsers.basic module, which will create a relationship for every found file.
+**Parsers**: A list of parsing modules which can parse the output of the command into new facts. Interested in this topic? Check out [how CALDERA makes decisions](https://github.com/mitre/caldera/wiki/How-CALDERA-makes-decisions) which goes into detail about parsers. 
 
 Abilities can also make use of two CALDERA REST API endpoints, [file upload and file download](https://github.com/mitre/caldera/wiki/File-upload-and-download).
 
