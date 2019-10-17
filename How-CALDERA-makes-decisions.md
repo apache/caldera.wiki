@@ -1,1 +1,1 @@
-## How does CALDERA make decisions?
+CALDERA makes decisions using parsers. 
