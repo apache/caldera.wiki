@@ -40,7 +40,7 @@ Each platform block consists of a:
 * command (required)
 * payload (optional)
 * cleanup (optional)
-* parser (optional)
+* parsers (optional)
 
 **Command**: A command can be 1-line or many and should contain the code you would like the ability to execute. The command can (optionally) contain variables, which are identified as #{variable}. In the example above, there is one variable used, #{files}. A variable means that you are letting CALDERA fill in the actual contents. CALDERA has 3 global variables: 
 
@@ -61,35 +61,23 @@ You can use these global variables freely and they will be filled in before the 
 
 Cleanup is not needed for abilities, like above, which download files through the payload block. Upon an operation completing, all payload files will be removed from the client (agent) computers.
 
-**Parser**: An instruction to parse the output of the command into a new fact. Let's look at an example ability that uses a parser:
+**Parsers**: A list of parsing modules which can parse the output of the command into new facts. Let's look at an example snippet of an ability that uses a parser:
 ```
-- id: 0360ede1-3c28-48d3-a6ef-6e98f562c5af
-  name: GetComputers (Alice)
-  description: Get a list of all computers in a domain
-  tactic: discovery
-  technique:
-    attack_id: T1003
-    name: discovery
-  platforms:
-    windows:
-      psh:
+    darwin:
+      sh:
         command: |
-          Import-Module .\PowerView.ps1 -Verbose -Force;
-          Get-NetComputer;
-        payload: PowerView.ps1
-        parser:
-          name: regex
-          property: host.host.fqdn
-          script: '[\S]+'
+          find /Users -name '*.#{file.sensitive.extension}' -type f -not -path '*/\.*' 2>/dev/null
+        parsers:
+          plugins.stockpile.app.parsers.basic:
+            - source: host.file.sensitive
+              edge: has_ext
+              target: file.sensitive.extension
 ```
 
-A parser block requires a name, property and script. Here's how you can read this: the command will be passed through the regex script, resulting in a list of host.host.fqdn facts. The resulting list of facts can then be used inside other abilities via variables.
-
-There are currently 3 named parsers:
-
-1. **regex**: the script should contain a Python regex expression
-2. **json**: the script should contain a key you want to parse the value out of. If the JSON is nested, use comma-separated keys (level1,level2,level3)
-3. **line**: the script should be an empty string. Using this parser, CALDERA will ignore the script field and "parse" each line of the output as a separate fact.
+A parser is identified by the module (plugins.stockpile.app.parsers.basic) which contains the code to parse the command's output. The parser can contain: 
+**Source** (required): A fact to create for any matches from the parser
+**Edge** (optional): A relationship between the source and target. This should be a string.
+**Target** (optional): A fact to create which the source connects too.
 
 Abilities can also make use of two CALDERA REST API endpoints, [file upload and file download](https://github.com/mitre/caldera/wiki/File-upload-and-download).
 
