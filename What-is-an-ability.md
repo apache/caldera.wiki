@@ -76,7 +76,9 @@ Cleanup is not needed for abilities, like above, which download files through th
 
 A parser is identified by the module (plugins.stockpile.app.parsers.basic) which contains the code to parse the command's output. The parser can contain: 
 **Source** (required): A fact to create for any matches from the parser
+
 **Edge** (optional): A relationship between the source and target. This should be a string.
+
 **Target** (optional): A fact to create which the source connects too.
 
 Abilities can also make use of two CALDERA REST API endpoints, [file upload and file download](https://github.com/mitre/caldera/wiki/File-upload-and-download).
