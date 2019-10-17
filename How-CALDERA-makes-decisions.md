@@ -1,4 +1,4 @@
-CALDERA makes decisions using parsers. 
+CALDERA makes decisions using parsers, which are optional blocks inside an ability.
 
 Let's look at an example snippet of an ability that uses a parser:
 ```
