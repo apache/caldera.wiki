@@ -11,4 +11,4 @@ When an operation runs, if it collects any new facts, a new fact source will be 
 
 ***
 
-[The local.yml file](https://github.com/mitre/caldera/wiki/The-local.yml-file)
+[Caldera's configuration file](https://github.com/mitre/caldera/wiki/The-default.yml-file-and-customizing-caldera's-configuration)
