@@ -64,7 +64,3 @@ Cleanup is not needed for abilities, like above, which download files through th
 **Parsers**: A list of parsing modules which can parse the output of the command into new facts. Interested in this topic? Check out [how CALDERA makes decisions](https://github.com/mitre/caldera/wiki/How-CALDERA-makes-decisions) which goes into detail about parsers. 
 
 Abilities can also make use of two CALDERA REST API endpoints, [file upload and file download](https://github.com/mitre/caldera/wiki/File-upload-and-download).
-
-***
-
-[What is a fact?](https://github.com/mitre/caldera/wiki/What-is-a-fact)
