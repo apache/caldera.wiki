@@ -91,7 +91,8 @@ class AbilityFetcher:
         self.services = services
 
     async def get_abilities(self, request):
-        return web.json_response(dict(abilities=await self.services.get('data_svc').explode_abilities()))
+        abilities = await self.services.get('data_svc').locate('abilities')
+        return web.json_response(dict(abilities=[a.display for a in abilities]))
 ```
 
 Now that our initialize function is filled in, let's add the plugin to the default.yml file and restart CALDERA. Once running, in a browser or via cURL, navigate to 127.0.0.1:8888/get/abilities. If all worked, you should get a JSON response back, with all the abilities within CALDERA. 
@@ -151,7 +152,8 @@ class AbilityFetcher:
 
     @template('abilities.html')
     async def get_abilities(self, request):
-        return dict(abilities=await self.services.get('data_svc').explode_abilities())
+        abilities = await self.services.get('data_svc').locate('abilities')
+        return web.json_response(dict(abilities=[a.display for a in abilities]))
 ``` 
 
 Restart CALDERA and navigate to the home page. You should see a new "abilities" tab at the top, clicking on this should navigate you to the new abilities.html page you created. 
