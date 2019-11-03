@@ -1,6 +1,6 @@
 ## Chain Ability Guide
 This guide focuses on the steps involved in creating a custom ability in CALDERA's Chain mode. All Chain mode 
-abilities can be loaded from a yaml file during startup, or edited in the Chain mode web UI. Abilities 
+abilities can be loaded from a yaml file during startup. Abilities 
 added to Chain mode enhance the capability of Chain mode's adversaries, and are limited only by what users can script 
 through a command line interface. 
 
