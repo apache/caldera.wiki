@@ -9,7 +9,3 @@ When this plugin is loaded, instead of showing the logs like a normal web applic
 When starting a session, a reverse-shell is downloaded and started on the agent, connecting back to the server over port 5678.
 
 When entering a session, a new "ZeroShell" is spun up (the terminal prompt should turn purple) and the operator is now "inside" the client machine with regular terminal access.
-
-***
-
-[Plugins: Mock](https://github.com/mitre/caldera/wiki/Plugins-mock)
