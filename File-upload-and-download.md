@@ -19,7 +19,3 @@ Files can also be downloaded indirectly through the [payload block of an ability
 ```bash
 curl -X POST -H "file:wifi.sh" http://localhost:8888/file/download > wifi.sh
 ```
-
-***
-
-[What is a plugin?](https://github.com/mitre/caldera/wiki/What-is-a-plugin)
