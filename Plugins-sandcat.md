@@ -67,7 +67,3 @@ For Windows computers, we assume 64-bit. If you are running 32-bit Windows, you'
 ```
 set GOARCH=386  
 ```
-
-***
-
-[Plugin: caltack](https://github.com/mitre/caldera/wiki/Plugins-caltack)
