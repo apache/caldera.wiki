@@ -87,8 +87,3 @@ Optionally, you can pass a key/value pair to filter your results. A sample reque
 ```
 {"index": "core_adversary", "adversary_id": 1}
 ```
-
-
-***
-
-[Plugin: adversary](https://github.com/mitre/caldera/wiki/Plugins-adversary)
