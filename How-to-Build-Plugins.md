@@ -49,9 +49,22 @@ The Stockpile plugin uses the data service to call load_database, passing a dire
 ### 54ndc47
 ```python
 async def initialize(app, services):
+    file_svc = services.get('file_svc')
+    await file_svc.add_special_payload('sandcat.go', SandService(file_svc).dynamically_compile)
+
     cat_api = SandApi(services=services)
-    app.router.add_route('POST', '/sand/beacon', cat_api.beacon)
+    cat_gui_api = SandGuiApi(services=services)
+    app.router.add_static('/sandcat', 'plugins/sandcat/static/', append_version=True)
+    app.router.add_static('/malicious', 'plugins/sandcat/static/malicious', append_version=True)
+    # cat
+    app.router.add_route('POST', '/sand/ping', cat_api.ping)
+    app.router.add_route('POST', '/sand/instructions', cat_api.instructions)
     app.router.add_route('POST', '/sand/results', cat_api.results)
+    # gui
+    app.router.add_route('GET', '/plugin/sandcat/gui', cat_gui_api.splash)
+    app.router.add_route('GET', '/plugin/sandcat/clone', cat_gui_api.clone_new_site)
+    app.router.add_route('GET', '/plugin/sandcat/malicious', cat_gui_api.malicious)
+
 ```
 
 The 54ndc47 plugin creates a new instance of a SandApi class (which is defined elsewhere in the plugin). It then attaches two new REST API endpoints to the app parameter. These are the two endpoints that the agent itself uses to interact with CALDERA, the first one to beacon in on schedule, the second one to post results after running an ability. 
