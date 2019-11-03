@@ -1,6 +1,6 @@
 ## Uploads
 
-Files can be uploaded to CALDERA by POST'ing a file to the /file/upload endpoint. Uploaded files will be put in the exfil_dir location specified in the [local.yml file](https://github.com/mitre/caldera/wiki/The-local.yml-file).
+Files can be uploaded to CALDERA by POST'ing a file to the /file/upload endpoint. Uploaded files will be put in the exfil_dir location specified in the default.yml file.
 
 ### Example
 ```bash
