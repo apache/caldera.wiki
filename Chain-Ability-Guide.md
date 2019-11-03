@@ -78,5 +78,3 @@ platforms:
         cleanup: ls
         payload: testing.ps1
 ```
-
-![alt text](https://github.com/mitre/caldera-docs/blob/master/images/ability.PNG "Integrated Bypass ExecutionPolicy ability")
