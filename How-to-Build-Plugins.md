@@ -72,7 +72,7 @@ The 54ndc47 plugin creates a new instance of a SandApi class (which is defined e
 
 ## Writing the code
 
-Now it's time to fill in your own initialize function. Let's start by appending a new REST API endpoint to the server. When this endpoint is hit, we will direct the request to a new class (AbilityFetcher) and function (get_abilities). The full hook.py file now looks like:
+Now it's time to fill in your own enable function. Let's start by appending a new REST API endpoint to the server. When this endpoint is hit, we will direct the request to a new class (AbilityFetcher) and function (get_abilities). The full hook.py file now looks like:
 ```python
 from aiohttp import web
 
