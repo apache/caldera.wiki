@@ -13,7 +13,7 @@ description = 'A sample plugin for demonstration purposes'
 address = None
 
 
-async def enable(app, services):
+async def enable(services):
     pass
 ```
 
@@ -21,10 +21,9 @@ The name should always be a single word, the description a phrase, and the addre
 
 ## The _enable_ function
 
-The enable function is what gets hooked into CALDERA at boot time. This function accepts two parameters:
+The enable function is what gets hooked into CALDERA at boot time. This function accepts one parameter:
 
-1. **app**: the AIOHTTP application object. Modifying this object allows you to add new REST API endpoints, new GUI pages and other HTTP-related functionality.  
-2. **services**: a list of core services that CALDERA creates at boot time, which allow you to interact with the core system in a safe manner. 
+1. **services**: a list of core services that CALDERA creates at boot time, which allow you to interact with the core system in a safe manner. 
 
 Core services can be found in the app/services directory.
 
@@ -34,7 +33,8 @@ Before we write our own plugin, let's look at a few initialize examples from exi
 
 ### Stockpile
 ```python 
-async def enable(app, services):
+async def enable(services):
+    app = services.get('app_svc').application
     file_svc = services.get('file_svc')
     await file_svc.add_special_payload('mission.go', StockpileService(file_svc).dynamically_compile)
 
@@ -48,7 +48,8 @@ The Stockpile plugin uses the data service to call load_database, passing a dire
 
 ### 54ndc47
 ```python
-async def enable(app, services):
+async def enable(services):
+    app = services.get('app_svc').application
     file_svc = services.get('file_svc')
     await file_svc.add_special_payload('sandcat.go', SandService(file_svc).dynamically_compile)
 
@@ -80,7 +81,8 @@ description = 'A sample plugin for demonstration purposes'
 address = None
 
 
-async def enable(app, services):
+async def enable(services):
+    app = services.get('app_svc').application
     fetcher = AbilityFetcher(services)
     app.router.add_route('*', '/get/abilities', fetcher.get_abilities)
 
@@ -140,7 +142,8 @@ description = 'A sample plugin for demonstration purposes'
 address = 'get/abilities'
 
 
-async def enable(app, services):
+async def enable(services):
+    app = services.get('app_svc').application
     fetcher = AbilityFetcher(services)
     app.router.add_route('*', '/get/abilities', fetcher.get_abilities)
 
