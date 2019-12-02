@@ -4,6 +4,8 @@ A plugin can be nearly anything, from a RAT/agent (like 54ndc47) to a new GUI or
 
 Plugins are stored in the plugins directory. If a plugin is also listed in the local.yml file, it will be loaded into CALDERA each time the server starts. A plugin is loaded through its hook.py file, which is "hooked" into the core system via the server.py (main) module.
 
+This walkthrough assumes you're pulling from the master branch.
+
 ## Creating the structure
 
 Start by creating a new directory called "abilities" in CALDERA's plugins directory. In this directory, create a hook.py file and ensure it looks like this:
@@ -115,7 +117,7 @@ Start by creating a "templates" directory inside your plugin directory (abilitie
 <body>
     <div class="topnav">
       <a href="/">Home</a>
-      <a class="active" href="/get/abilities">Abilities</a>
+      <a class="active" href="/plugin/abilities/gui">Abilities</a>
       <div class="topnav-right">
         <a href="/logout">Logout</a>
       </div>
@@ -133,30 +135,37 @@ Start by creating a "templates" directory inside your plugin directory (abilitie
 Note how the header includes the shared CSS files from the GUI plugin. 
 
 Then, back in your hook.py file, let's fill in the address variable and ensure we return the new abilities.html page when a user requests 127.0.0.1/get/abilities. Here is the full hook.py:
-```python
-from aiohttp_jinja2 import template
 
+```python
+from aiohttp_jinja2 import template, web
 
 name = 'Abilities'
 description = 'A sample plugin for demonstration purposes'
-address = 'get/abilities'
-
+address = '/plugin/abilities/gui'
 
 async def enable(services):
     app = services.get('app_svc').application
     fetcher = AbilityFetcher(services)
-    app.router.add_route('*', '/get/abilities', fetcher.get_abilities)
+    app.router.add_route('*', '/plugin/abilities/gui', fetcher.splash)
+    app.router.add_route('GET', '/get/abilities', fetcher.get_abilities)
 
 
 class AbilityFetcher:
-
     def __init__(self, services):
         self.services = services
+        self.auth_svc = services.get('auth_svc')
 
-    @template('abilities.html')
     async def get_abilities(self, request):
         abilities = await self.services.get('data_svc').locate('abilities')
         return web.json_response(dict(abilities=[a.display for a in abilities]))
-``` 
 
-Restart CALDERA and navigate to the home page. You should see a new "abilities" tab at the top, clicking on this should navigate you to the new abilities.html page you created. 
+    @template('abilities.html')
+    async def splash(self, request):
+        await self.auth_svc.check_permissions(request)
+        abilities = await self.services.get('data_svc').locate('abilities')
+        return(dict(abilities=[a.display for a in abilities]))
+```
+Restart CALDERA and navigate to the home page. Be sure to run ```server.py```
+with the ```--fresh``` flag to flush the previous object store database. 
+
+You should see a new "abilities" tab at the top, clicking on this should navigate you to the new abilities.html page you created. 
