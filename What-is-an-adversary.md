@@ -36,7 +36,3 @@ phases:
     - 90c2efaa-8205-480d-8bb6-61d90dbaf81b #find sensitive files
     - 6469befa-748a-4b9c-a96d-f191fde47d89 #create staging dir
 ```
-
-***
-
-[What is a planner?](https://github.com/mitre/caldera/wiki/What-is-a-planner)
