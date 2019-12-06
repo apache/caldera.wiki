@@ -15,8 +15,6 @@ exfil_dir: /tmp
 enabled_plugins:
   - stockpile
   - sandcat
-  - gui
-  - chain
 api_key: ADMIN123
 users:
   admin: admin
