@@ -1,0 +1,12 @@
+The CALDERA server is intended to be run on a Linux (any distribution) or MacOS. The basic requirements to run it are:
+
+1. python3.5.3 or higher
+2. pip installation of the requirements.txt, found at the root of the source code
+
+> Windows computers can be used to host the server but this has not been thoroughly tested and instructions may vary
+
+If you would like to utilize the full power of the server, you can run our auto-installer at the root of the project. This installer will additionally install:
+
+### GoLang
+
+This is used to dynamically compile the 54ndc47 agent every time it is requested, giving it a new file hash each time. If GoLang is not installed on the server, the agent will be downloaded from the sandcat/payloads directory and will not be dynamically compiled.
