@@ -1,9 +1,11 @@
-The CALDERA server is intended to be run on a Linux (any distribution) or MacOS. The basic requirements to run it are:
+The CALDERA server is intended to be run on a Linux (any distribution) or MacOS. There are no system requirements for RAM/CPU.
+
+> Windows computers can be used to host the server but this has not been thoroughly tested and instructions may vary
+
+The basic requirements to run it are:
 
 1. python3.5.3 or higher
 2. pip installation of the requirements.txt, found at the root of the source code
-
-> Windows computers can be used to host the server but this has not been thoroughly tested and instructions may vary
 
 If you would like to utilize the full power of the server, you can run our auto-installer at the root of the project. This installer will additionally install:
 
