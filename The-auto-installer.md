@@ -14,3 +14,6 @@ If you would like to utilize the full power of the server, you can run our auto-
 
 This is used to dynamically compile the 54ndc47 agent every time it is requested, giving it a new file hash each time. If GoLang is not installed on the server, the agent will be downloaded from the sandcat/payloads directory and will not be dynamically compiled.
 > If GoLang is installed, you can dynamically compile any Go payload per request by simply utilizing the file_svc:compile_go function. You'll see examples of this in the sandcat and terminal plugins.
+
+## MinGW
+MinGW enables gcc compiling support for windows platforms. Caldera uses MinGW to build C-Shared library (DLLs) versions of Sandcat.
