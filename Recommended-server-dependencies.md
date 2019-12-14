@@ -10,5 +10,6 @@ The basic server requirements are:
 If you would like to utilize the full power of the server, you can run our auto-installer at the root of the project. This installer will additionally install:
 
 ### GoLang
+***
 
 This is used to dynamically compile the 54ndc47 agent every time it is requested, giving it a new file hash each time. If GoLang is not installed on the server, the agent will be downloaded from the sandcat/payloads directory and will not be dynamically compiled.
