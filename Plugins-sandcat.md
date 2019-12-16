@@ -6,6 +6,8 @@ The Sandcat plugin, otherwise known as 54ndc47, is the default agent that CALDER
 
 To deploy 54ndc47, use one of the built-in delivery commands which allows you to run the agent on any operating system. Each of these commands downloads the compiled 54ndc47 executable from CALDERA and runs it immediately:
 
+> You can also go to the plugins -> sandcat GUI page and view these same delivery commands, along with a few other customized options. The delivery commands available there include a few extra goodies, such as persistence and the automatic renaming of the sandcat executable to a random name.
+
 **OSX**:
 ```
 curl -sk -X POST -H 'file:sandcat.go' -H 'platform:darwin' http://localhost:8888/file/download > /tmp/sandcat-darwin && chmod +x /tmp/sandcat-darwin && /tmp/sandcat-darwin -server http://localhost:8888 -group my_group -v; 
