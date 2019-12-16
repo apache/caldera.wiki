@@ -4,7 +4,7 @@ When this plugin is loaded, you'll get access to a new GUI page which allows you
 
 ## Custom commands
 There are a handful of custom commands built into the reverse-shell.
-* upload: exfil a single file to the server
+* **upload**: exfil a single file to the server
 > example: upload notes.txt
-* download: drop any file from any of the server's payload directories on the target
+* **download**: drop any file from any of the server's payload directories on the target
 > example: download sandcat.go-linux
