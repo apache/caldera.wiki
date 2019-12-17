@@ -1,14 +1,11 @@
-### This page is under construction
+If you would like to install CALDERA quickly using our recommended approach, you should use the auto-installer.sh script, found at the root of the project. This script can be run on MacOS, Ubuntu and CentOS computers:
+```
+./auto-installer.sh --darwin
+./auto-installer.sh --centos
+./auto-installer.sh --ubuntu
+```
 
-The CALDERA server is intended to be run on a Linux (any distribution) or MacOS. There are no system requirements for RAM/CPU.
-> Windows computers can be used to host the server but this has not been thoroughly tested and instructions may vary
-
-The basic server requirements are:
-
-1. python3.5.3 or higher
-2. pip installation of the requirements.txt, found at the root of the source code
-
-If you would like to utilize the full power of the server, you can run our auto-installer.sh at the root of the project. This installer will additionally install:
+This installer will additionally install:
 
 ## A Python virtual environment
 
