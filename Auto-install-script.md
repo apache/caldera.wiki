@@ -8,7 +8,11 @@ The basic server requirements are:
 1. python3.5.3 or higher
 2. pip installation of the requirements.txt, found at the root of the source code
 
-If you would like to utilize the full power of the server, you can run our auto-installer at the root of the project. This installer will additionally install:
+If you would like to utilize the full power of the server, you can run our auto-installer.sh at the root of the project. This installer will additionally install:
+
+## A Python virtual environment
+
+A new virtualenv for Python will be created at the root of the project, called calderaenv. All PIP requirements will be installed here instead of the host machine directly. 
 
 ## GoLang
 
