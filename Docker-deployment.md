@@ -9,3 +9,11 @@ docker build . -t caldera:server
 ```
 docker run -p 8888:8888 caldera:server
 ```
+
+Please note that if you have additional ports you're exposing to the container, you will have to pass additional arguments.
+
+For example, if you were to allow the terminal plugin, port 5678 would have to be exposed thus requiring the following argument:
+
+```
+docker run -p 5678:5678 -p 8888:8888 caldera:server
+```
