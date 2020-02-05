@@ -1,1 +1,1 @@
-Under construction
+Build humans to emulate behavior on your network.  This is meant to mask caldera traffic and make it harder for defenders to identify malicious traffic.
