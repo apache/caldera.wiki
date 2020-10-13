@@ -1,1 +1,0 @@
- *Full documentation, training and use-cases can be found [here](https://caldera.readthedocs.io/en/latest/).*
